@@ -1,0 +1,7 @@
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+.DS_Store
+.obsidian/workspace*.json
