@@ -119,16 +119,13 @@ Apply safe fixes (links, stubs) directly. Send judgment calls to `pending/` with
 
 ```markdown
 ## [YYYY-MM-DD] ingest | <title>
-```
-
-The type is one of `ingest`, `query`, `lint`, `approve` or `build`. Use today's date.
-
-```markdown
 
 - What happened
 - Files created or changed
 - Open questions raised
 ```
+
+The type is one of `ingest`, `query`, `lint`, `approve` or `build`. Use today's date.
 
 `grep "^## \[" log.md | tail` shows recent activity.
 
