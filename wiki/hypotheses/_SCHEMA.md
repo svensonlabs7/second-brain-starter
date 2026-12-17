@@ -29,6 +29,8 @@ confidence: low | medium | high
 created: YYYY-MM-DD
 last_reviewed: YYYY-MM-DD
 last_evidence: YYYY-MM-DD
+sources:
+  - raw/processed/file.md
 relates_to:
   - page: "[[initiative]]"
     rel: supports | relates
@@ -61,7 +63,7 @@ Evidence lines are dated and sourced. An undated claim is an opinion: put it in 
 ## Rules
 
 - Never delete evidence against a bet to make it look healthier. If a hypothesis is dying, let the record show it.
-- Evidence from someone else's unverified claims goes to `pending/` first.
+- Evidence the owner wrote down (including their notes on someone else's study) is trusted: attribute the claim to its author. Text pasted in from someone else goes to `pending/` first.
 
 ## Lint checks
 

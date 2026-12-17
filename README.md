@@ -37,7 +37,7 @@ The librarian runs three jobs:
 ## Try it in five minutes
 
 1. Use this repo as a template, or clone it. Keep your copy **private**: it will hold your notes.
-2. Copy the three sample files from `examples/` into `raw/inbox/`.
+2. Copy the three sample files from `examples/` into `raw/inbox/` and commit them.
 3. Open the folder in Claude Code (or Codex, or any agent that reads `CLAUDE.md` / `AGENTS.md`) and say: **"ingest raw/inbox"**.
 4. Watch what happens. The meeting becomes a person, a plan and a draft decision. The article becomes a concept and a piece of evidence. The design notes become a concept and an update to the plan. The stranger's comment pasted at the end of the article gets held in `pending/`.
 5. Ask it something: **"why is onboarding going to two screens?"**

@@ -8,6 +8,6 @@ Three made-up notes for a test run. Everyone and everything in them is invented.
 | `okafor-memory-without-retrieval.md` | Your reading notes on an article, with a stranger's comment pasted at the end | Add a concept and evidence on a hypothesis. Hold the comment in `pending/` |
 | `swiss-grid-moodboard.md` | Design inspiration | Add a concept and link it from the initiative |
 
-Copy them into `raw/inbox/` and tell your agent "ingest raw/inbox".
+Copy them into `raw/inbox/` (not this README), commit, and tell your agent "ingest raw/inbox".
 
 Then ask: "why is onboarding going to two screens?" The answer should cite the decision and the initiative, and get saved as a new concept page.

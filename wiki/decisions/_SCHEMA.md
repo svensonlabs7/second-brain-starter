@@ -25,7 +25,7 @@ type: decision
 status: pending | decided | superseded | reversed
 created: YYYY-MM-DD
 last_reviewed: YYYY-MM-DD
-decided_by: owner | "owner + <who>"
+decided_by: owner | "owner + <who>"   # leave as TODO while pending
 reverse_by: YYYY-MM-DD   # optional date to re-check
 sources:
   - raw/processed/file.md

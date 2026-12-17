@@ -7,6 +7,7 @@ Every page in `wiki/`, with one line each. The librarian updates this on every i
 ## Initiatives
 
 ## Concepts
+- [[overview]] - the big picture of what's in this brain
 - [[open-questions]] - contradictions and facts waiting for the owner to confirm
 
 ## Decisions
